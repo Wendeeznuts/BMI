@@ -1,0 +1,124 @@
+:root {
+  --primary: #14e1b8;
+  --dark: #0f172a;
+  --muted: #64748b;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px;
+}
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.header span {
+  color: var(--primary);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+/* Calculator card */
+.calculator {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.calculator h3 {
+  font-size: 14px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.calculator input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 16px;
+}
+
+.calculator button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculator button:first-of-type {
+  background: var(--primary);
+  color: #022c22;
+}
+
+.reset {
+  margin-top: 10px;
+  background: #e5e7eb;
+  color: #334155;
+}
+
+/* Result */
+.result {
+  margin-top: 24px;
+  padding: 20px;
+  background: #ecfdf9;
+  border-radius: 12px;
+  border-left: 5px solid var(--primary);
+}
+
+.result h2 {
+  font-size: 32px;
+}
+
+.result p {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* Promo card */
+.promo {
+  border-radius: 20px;
+  padding: 40px;
+  color: white;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("https://images.unsplash.com/photo-1552058544-f2b08422138a");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.promo-btn {
+  background: white;
+  color: black;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  width: fit-content;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+}
